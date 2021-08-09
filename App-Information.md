@@ -1,5 +1,5 @@
 # Welcome to the ProyectoRaspArduino(Terrarium manager) wiki!
-Here are some important description, information and considerations of the app in case you need to llok for something.
+Here are some important description, information, considerations, etc of the app in case you need to llok for something.
 <br>
 Also this wiki will be used as documentation of the project.
 
