@@ -1,7 +1,4 @@
-# Welcome to the ProyectoRaspArduino(Terrarium manager) wiki!
-Here are some important description, information, considerations, etc of the app in case you need to llok for something.
-<br>
-Also this wiki will be used as documentation of the project.
+# Documentation
 
 ## Considerations
 * The app only runs in Windows and Linux operative systems, apple operative systems are intentionally not supported!.
