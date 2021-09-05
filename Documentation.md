@@ -7,4 +7,13 @@
 pipreqs path/to/code
 ```
 
+# Installation script
+## InstalacionBase script
+This script will configure our project after being cloned from the github repository in order to protect more our code of the part of the server.
+<br>
+There are 3 options that we can execute in this script.
+* ``python3 InstalacionBase.py --help``
+* ``python3 InstalacionBase.py --install``
+* ``python3 InstalacionBase.py --exeFlask``
+
 # This wiki is still on development and more information will be added.
