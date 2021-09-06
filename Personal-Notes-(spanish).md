@@ -11,8 +11,13 @@ npm init
 
 Para instalar electron
 ```
-npm install electron
+npm install electron --save-dev
 ```
+
+Para ejecutar el electron-builder primero se debe de instalar la misma biblioteca
+``` npm install electron-builder --save-dev ```
+y para crear el ejecutable de electron es el siguiente
+``` npm run dist ```
 
 ### En linux
 Instalar node
