@@ -71,4 +71,9 @@ Algo común es realizar el manejo de versiones mediante 3 números: X.Y.Z y cada
 - git commit -m "Title" -m "Description .........."
 
 ## Crear ejecutable para el flask
-- Por definir
+- pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources/Imgs/serverIco.ico" --add-data "./resources/Flask/static:static/" --add-data "./resources/Flask/templates:templates/" "./resources/Flask/main.py"
+
+## Para la opción exeFlask del script InstalacionBase
+- Hace falta eliminar appData.json dentro de la carpeta resources y tal vez más cosas.
+- Borrar carpeta dist vacía después de haber movido el ejecutable de flask.
+- Borrar en la altura del archivo InstalacionBase todos los demás archivos que no se utilizarán más.
