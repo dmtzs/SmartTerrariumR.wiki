@@ -14,6 +14,6 @@ This script will configure our project after being cloned from the github reposi
 There are 3 options that we can execute in this script.
 * ``python3 InstalacionBase.py --help``
 * ``python3 InstalacionBase.py --install``
-* ``python3 InstalacionBase.py --exeFlask``
+* ``python3 InstalacionBase.py --exes``
 
 # This wiki is still on development and more information will be added.
