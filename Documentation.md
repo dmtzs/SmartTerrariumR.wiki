@@ -21,7 +21,7 @@ If you want to put in production by hand please follow the nex instructions.
 <br>
 * Run the next command:
 ```
-pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources/Imgs/serverIco.ico" --add-data "./resources/Flask/static;static/" --add-data "./resources/Flask/templates;templates/"
+pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources/Imgs/serverIco.ico" --add-data "./resources/Flask/static;static/" --add-data "./resources/Flask/templates;templates/" "./resources/Flask/main.py"
 ```
 
 # This wiki is still on development and more information will be added.
