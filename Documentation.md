@@ -16,4 +16,12 @@ There are 3 options that we can execute in this script.
 * ``python3 InstalacionBase.py --install``
 * ``python3 InstalacionBase.py --exes``
 
+## Manual commands
+If you want to put in production by hand please follow the nex instructions.
+<br>
+* Run the next command:
+```
+pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources/Imgs/serverIco.ico" --add-data "./resources/Flask/static;static/" --add-data "./resources/Flask/templates;templates/"
+```
+
 # This wiki is still on development and more information will be added.
