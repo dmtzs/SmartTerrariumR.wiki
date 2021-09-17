@@ -83,5 +83,5 @@ pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources
 ## Variable de entorno
 - Para obtener variable de entorno desde node [clic aquí](https://qastack.mx/programming/4870328/read-environment-variables-in-node-js)
 - Para cambiar variable de entorno pasar lo escrito antes en el programa de extras aquí
-- Instalar archivo deb desde línea de comandos [clic aquí](https://www.comoinstalarlinux.com/ubuntu-como-instalar-un-deb/)
+- Instalar archivo deb desde línea de comandos posicionarse en la ruta: sudo dpkg -i NombreDelArchivodeb
 - El directorio en el que está la aplicación instalada es: /opt/TerrariumApp/terrario-app.
