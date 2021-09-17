@@ -79,3 +79,8 @@ pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources
 - Hace falta eliminar appData.json dentro de la carpeta resources y tal vez más cosas.
 - Borrar carpeta dist vacía después de haber movido el ejecutable de flask.
 - Borrar en la altura del archivo InstalacionBase todos los demás archivos que no se utilizarán más.
+
+## Variable de entorno
+- Para obtener variable de entorno desde node [clic aquí](https://qastack.mx/programming/4870328/read-environment-variables-in-node-js)
+- Para cambiar variable de entorno pasar lo escrito antes en el programa de extras aquí
+- Instalar archivo deb desde línea de comandos [clic aquí](https://www.comoinstalarlinux.com/ubuntu-como-instalar-un-deb/)
