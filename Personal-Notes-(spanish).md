@@ -88,3 +88,4 @@ pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources
 sudo dpkg -i NombreDelArchivodeb
 ```
 - El directorio en el que está la aplicación instalada es: /opt/TerrariumApp/terrario-app.
+- Para distribuir la aplicación [clic aquí](https://ichi.pro/es/empaquetado-y-distribucion-de-aplicaciones-de-electron-usando-electron-builder-54012524198105)
