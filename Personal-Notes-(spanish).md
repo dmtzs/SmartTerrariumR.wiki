@@ -35,6 +35,28 @@ sudo apt install npm
 Si en linux se tiene problemas para ejecutar lo de flask:
 [Ejecutar correctamente flask](https://medium.com/@sanzidkawsar/the-python-flask-problem-oserror-errno-98-address-already-in-use-flask-49daaccaef4f)
 
+Para personalizar la barra de menú del electron en caso de que se quiera:
+```javascript
+const template= [
+    {
+        label: "Reiniciar",
+        submenu: [
+            {
+                label: "reiniciar sistema",
+                accelerator: "Alt+F4",
+                click(){
+                    exec('taskkill /IM "python.exe" /F');
+                    //exec('pkill -xf "python3 ./Flask/main.py"');
+                    //exec('reboot');
+                    //Queda pendiente función para validar sistema operativo, si es mac no se ejecuta la app si no ejecutar el kill correspondiente.
+                    app.quit();
+                }
+            }
+        ]
+    }
+];
+```
+
 ## Archivo json -> appData
 - Continuar creando el archivo json en donde se tomará alguna de las configuraciones de la app como los rangos de las temperaturas, humedad, etc
 - Continuar agregando mas cosas que nos interesen que se quede en ese archivo como configuración de la app
