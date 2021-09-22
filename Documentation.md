@@ -7,7 +7,7 @@
 pipreqs path/to/code
 ```
 
-# Installation script
+# Installation
 ## InstalacionBase script
 This script will configure our project after being cloned from the github repository in order to protect more our code of the part of the server.
 <br>
