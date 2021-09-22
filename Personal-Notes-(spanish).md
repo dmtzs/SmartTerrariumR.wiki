@@ -57,6 +57,8 @@ const template= [
 ];
 ```
 
+Para builder de electron [clic aquí](https://www.electron.build/configuration/configuration)
+
 ## Archivo json -> appData
 - Continuar creando el archivo json en donde se tomará alguna de las configuraciones de la app como los rangos de las temperaturas, humedad, etc
 - Continuar agregando mas cosas que nos interesen que se quede en ese archivo como configuración de la app
