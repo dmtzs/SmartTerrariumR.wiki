@@ -104,7 +104,8 @@ pyinstaller --noconfirm --onefile --windowed --name "Server" --icon "./resources
 - Borrar carpeta dist vacía después de haber movido el ejecutable de flask.
 - Borrar en la altura del archivo InstalacionBase todos los demás archivos que no se utilizarán más.
 
-## Variable de entorno
+## Scripts extras
+### Variables de entorno
 - Para obtener variable de entorno desde node [clic aquí](https://qastack.mx/programming/4870328/read-environment-variables-in-node-js)
 - Para cambiar variable de entorno pasar lo escrito antes en el programa de extras aquí
 - Instalar archivo deb desde línea de comandos posicionarse en la ruta:
@@ -113,3 +114,31 @@ sudo dpkg -i NombreDelArchivodeb
 ```
 - El directorio en el que está la aplicación instalada es: /opt/TerrariumApp/terrario-app.
 - Para distribuir la aplicación [clic aquí](https://ichi.pro/es/empaquetado-y-distribucion-de-aplicaciones-de-electron-usando-electron-builder-54012524198105)
+- Script de python para manejar variables de entorno
+```python
+import os
+
+#print(os.getenv("SHELL"))
+#print(os.getenv("SESSION_MANAGER"))
+
+#Esto en linux no setea realmente la variable de entorno porque se debe de ejecutar el programa para que esto sirva
+#os.environ["PRUEBA"]= "/bin/bash"
+os.environ.setdefault("PRUEBA", "Nuevo_valor")
+print(os.environ["PRUEBA"])
+
+if "PRUEBA" in os.environ:
+    print("Existe")
+else:
+    print("No existe")
+
+print("Borrando variable")
+os.environ.pop("PRUEBA")
+```
+### Para listar los puertos serial que usan actualmente
+```python
+
+import serial.tools.list_ports
+ports = list(serial.tools.list_ports.comports())
+for p in ports:
+    print(p)
+```
