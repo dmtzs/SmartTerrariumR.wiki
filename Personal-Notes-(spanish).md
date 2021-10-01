@@ -142,3 +142,5 @@ ports = list(serial.tools.list_ports.comports())
 for p in ports:
     print(p)
 ```
+### Para arrancar una aplicación al iniciarse la raspberry
+- Para poder ver la manera de hacer esto dar clic [aquí](https://raspberrypi-espana.es/ejecutar-programa-de-inicio/)
