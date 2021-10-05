@@ -5,5 +5,3 @@ Here are some important description, information, considerations, etc of the app
 Also this wiki will be used as documentation of the project.
 <br>
 [Click here](https://github.com/dmtzs/ProyectoRaspArduino/wiki/Documentation) in order to go to the documentation page of the wiki.
-
-# This wiki is still on development and more information will be added.
