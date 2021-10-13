@@ -159,3 +159,7 @@ for p in ports:
       }
     ],
 ```
+
+### Para identificar plataforma de 64 o 32 bits
+- Dar clic [aquí](https://www.iteramos.com/pregunta/78274/como-puedo-detectar-si-python-se-ejecuta-como-una-aplicacion-de-64-bits)
+- De igual manera se recomienda usar el clásico ``platform.system()`` para complementar en cuanto al conocer el sistema operativo más la arquitectura como lo indica el punto anterior en el enlace.
