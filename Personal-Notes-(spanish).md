@@ -141,6 +141,7 @@ for p in ports:
 ```
 ### Para arrancar una aplicación al iniciarse la raspberry
 - Para poder ver la manera de hacer esto dar clic [aquí](https://raspberrypi-espana.es/ejecutar-programa-de-inicio/)
+- Otra manera aparente de arrancar aplicación desde el inicio de la raspberry clic [aquí](https://programmerclick.com/article/37061651682/)
 
 ### Extra resources en package.json con appData incluido
 ```json
