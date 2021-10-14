@@ -1,7 +1,7 @@
 # Wiki
-* [Home](https://github.com/dmtzs/ProyectoRaspArduino/wiki)
+* [Home](https://github.com/dmtzs/SmartTerrariumR/wiki)
 
 **The project**
-* [About us](https://github.com/dmtzs/ProyectoRaspArduino/wiki/About-us)
-* [Documentation](https://github.com/dmtzs/ProyectoRaspArduino/wiki/Documentation)
-* [Personal notes (spanish)](https://github.com/dmtzs/ProyectoRaspArduino/wiki/Personal-Notes-(spanish))
+* [About us](https://github.com/dmtzs/SmartTerrariumR/wiki/About-us)
+* [Documentation](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation)
+* [Personal notes (spanish)](https://github.com/dmtzs/SmartTerrariumR/wiki/Personal-Notes-(spanish))
