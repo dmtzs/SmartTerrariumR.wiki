@@ -1,5 +1,5 @@
 Welcome to the ProyectoRaspArduino wiki!
-# Welcome to the ProyectoRaspArduino(Terrarium manager) wiki!
+# Welcome to the Smart Terrarium project(Terrarium manager) wiki!
 Here are some important description, information, considerations, etc of the app in case you need to look for something.
 <br>
 Also this wiki will be used as documentation of the project.
