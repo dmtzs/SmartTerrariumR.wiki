@@ -8,4 +8,4 @@
 
 ****Instructives****
 * [English instructive](https://github.com/dmtzs/SmartTerrariumR/wiki/Instructive-english)
-* [Instructivo español](https://github.com/dmtzs/SmartTerrariumR/wiki/Instructivo-español)
+* [Instructivo español](https://github.com/dmtzs/SmartTerrariumR/wiki/Instructivo-espanol)
