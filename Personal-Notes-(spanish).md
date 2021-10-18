@@ -167,3 +167,38 @@ for p in ports:
 - Dar clic [aquí](https://www.iteramos.com/pregunta/78274/como-puedo-detectar-si-python-se-ejecuta-como-una-aplicacion-de-64-bits)
 - De igual manera se recomienda usar el clásico ``platform.system()`` para complementar en cuanto al conocer el sistema operativo más la arquitectura como lo indica el punto anterior en el enlace.
 - El enlace paraa ver todas las posibles descargas del IDE de arduino dando clic [aquí](https://www.arduino.cc/en/software)
+
+### Forma original de manual.html
+```html
+{% extends 'layout.html' %}
+
+{% block title %}
+	Modo Manual
+{% endblock %}
+
+{%block content %}
+
+<div class="container-fluid h-100" id="indexPage">
+	<div class="row m-0 justify-content-center align-items-start h-50">
+		<div class="bloqueTempHum">{% include 'includes/humTemp.html' %}</div>
+	</div>
+
+	<div class="row justify-content-around h-auto DiaNoche">
+		{% include 'includes/diaNoche.html' %}
+		<div class="col botonesManual">
+			<div class="row justify-content-center">
+				<button type="button" class="bot-rellenar-bebedero manual-buttons disable_inputs"
+					id="rellenar-bebedero">
+					Rellenar bebedero
+				</button>
+			</div>
+			<div class="row justify-content-center">
+				<button type="button" class="bot-humedecer-terrario manual-buttons disable_inputs" id="humedecer">
+					Humedecer
+				</button>
+			</div>
+		</div>
+	</div>
+</div>
+{% endblock %}
+```
