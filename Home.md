@@ -6,7 +6,9 @@ Also this wiki will be used as documentation of the project.
 <br>
 [Click here](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation) in order to go to the documentation page of the wiki.
 
-# Important note
+<br>
+
+## Important note
 If you want to clone locally this wiki in order to see in a correctly way the markdown format in VSCode please download the next extension
 * [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
 
