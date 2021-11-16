@@ -1,3 +1,8 @@
+<p align="center">
+  <h1 align="center" style="margin: 0 auto 0 auto;">Documentation</h1>
+  <h5 align="center" style="margin: 0 auto 0 auto;">Smart terrarium</h5>
+</p>
+
 # Considerations
 * The app only runs in Windows and Linux operative systems, apple operative systems are intentionally not supported!.
 * The app works in 64 bits operative systems, in this case the app is been builded to run in a reaspberry pi 4B+ with a capability to have an 64 bits ARM operative systems.
