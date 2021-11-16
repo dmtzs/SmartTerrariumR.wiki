@@ -61,24 +61,15 @@ const template= [
 
 Para builder de electron [clic aquí](https://www.electron.build/configuration/configuration)
 
-## Archivo json -> appData
-- Continuar creando el archivo json en donde se tomará alguna de las configuraciones de la app como los rangos de las temperaturas, humedad, etc
-- Continuar agregando mas cosas que nos interesen que se quede en ese archivo como configuración de la app
-- Los rangos de humedad y temperaturas es para que el usuario defina que si baja de esos rangos se active lo que debe activarse
-- El estado de los focos es para que el usuario indique qué foco es el que se debe de encender en caso la temperatura del terrario baje del rango que el usuario desea
-- Los nombres de usuario es para mostrarle algunas cosas de la app con su nombre para ese sentimiento de pertenencia
-- Lo que está antes de la configuración es para mostrar un poco de info general de la app.
-- Lo de modo app es para que se inicie en modo automático de manera predeterminada
-
 ## Preparar rasp para el arduino
 - [Permisos puerto serial](https://askubuntu.com/questions/58119/changing-permissions-on-serial-port)
 - De igual forma se podría usar un script para automatizar estos pasos necesarios de manera obligatoria
 - Comando: sudo usermod -a -G dialout $USER
-- [Teclado matricial físico](https://descubrearduino.com/conectar-teclado-a-raspberry-pi/)
-- [Teclado html](https://www.youtube.com/watch?v=uGohVJhgSN8&t=594s)
-- [Teclado jquery](https://www.jose-aguilar.com/blog/teclado-virtual-con-jquery/)
-- Para checar proceso de python: ps -ef | grep python3
-- Para la pantalla táctil: sudo ./LCD7B-show
+- Para checar proceso de python: ps aux | grep python3
+- Para la pantalla táctil aunque en este caso es porque es la pantalla que se compró, puede que esto cambie:
+```
+sudo ./LCD7B-show
+```
 
 ## Control de versiones
 Algo común es realizar el manejo de versiones mediante 3 números: X.Y.Z y cada uno indica una cosa diferente:
@@ -93,23 +84,14 @@ Algo común es realizar el manejo de versiones mediante 3 números: X.Y.Z y cada
 - Versión menor o Y, cuando hacemos correcciones menores, cuando arreglamos un error y se agregan funcionalidades que no son cruciales para el proyecto.
 - Revisión o Z, cada vez que entregamos el proyecto.
 
-## Comando comentarios adicionales desde terminal git
-- git commit -m "Title" -m "Description .........."
-
-## Para la opción exeFlask del script InstalacionBase
-- Hace falta eliminar appData.json dentro de la carpeta resources y tal vez más cosas.
-- Borrar carpeta dist vacía después de haber movido el ejecutable de flask.
-- Borrar en la altura del archivo InstalacionBase todos los demás archivos que no se utilizarán más.
-
 ## Scripts extras
 ### Variables de entorno
 - Para obtener variable de entorno desde node [clic aquí](https://qastack.mx/programming/4870328/read-environment-variables-in-node-js)
 - Para cambiar variable de entorno pasar lo escrito antes en el programa de extras aquí
 - Instalar archivo deb desde línea de comandos posicionarse en la ruta:
-```
+```bash
 sudo dpkg -i NombreDelArchivodeb
 ```
-- El directorio en el que está la aplicación instalada es: /opt/TerrariumApp/terrario-app.
 - Para distribuir la aplicación [clic aquí](https://ichi.pro/es/empaquetado-y-distribucion-de-aplicaciones-de-electron-usando-electron-builder-54012524198105)
 - Script de python para manejar variables de entorno
 ```python
@@ -201,4 +183,31 @@ for p in ports:
 	</div>
 </div>
 {% endblock %}
+```
+
+Se debe crear un archivo bash para colocar ese archivo en apps de inicio y a través de el se pueda iniciar la aplicación.
+El archivo bash debe contener lo siguiente:
+```bash
+#!/bin/bash
+cd ~/rutaAbsolutaParaLaApp/SmartTerrariumR
+exec ./SmartTerra.AppImage
+```
+A su vez desde terminal se debe guardar en la siguiente ruta para agregar el archivo bash como app de inicio:
+```
+/home/actualUsuario/.config/autostart/startTerra.sh.desktop
+```
+
+y el contenido del archivo desktop debe ser:
+```desktop
+[Desktop Entry]
+Type=Application
+Exec=/home/diego/Documents/SmartTerrariumR/startTerra.sh
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name[es]=Smart Terrarium
+Name=Smart Terrarium
+Comment[es]=Inits the application of the smart terrarium
+Comment=Inits the application of the smart terrarium
+X-GNOME-Autostart-Delay= 3
 ```
