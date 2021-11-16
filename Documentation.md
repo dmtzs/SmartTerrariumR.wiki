@@ -7,25 +7,61 @@
 pipreqs path/to/code
 ```
 
-# Installation
+# Set application to production (Linux only)
 ## InstalacionBase script
 This script will configure our project after being cloned from the github repository in order to protect more our code of the part of the server.
 <br>
 There are 3 options that we can execute in this script and please execcute first the one which is of help in order to show more information about the other options.
-* ``python3 InstalacionBase.py --help``
-* ``python3 InstalacionBase.py --install``
-* ``python3 InstalacionBase.py --exes``
+```
+python3 InstalacionBase.py --help
+```
+
+```
+python3 InstalacionBase.py --install
+```
+
+```
+python3 InstalacionBase.py --exes
+```
 
 ## Manual commands
 If you want to put in production by hand please follow the nex instructions.
 <br>
-* Run the next command in windows:
-```
-pyinstaller --noconfirm --onefile --windowed --icon "./resources/Imgs/serverIco.ico" --add-data "./resources/Flask/app;app/" --add-data "./resources/Flask/TerrariumLib;TerrariumLib/" "./resources/Flask/main.py"
-```
-* Or run the next command in linux:
+Run the next command:
 ```
 pyinstaller --noconfirm --onefile --windowed --icon "./resources/Imgs/serverIco.xbm" --add-data "./resources/Flask/app:app/" --add-data "./resources/Flask/TerrariumLib:TerrariumLib/" "./resources/Flask/main.py"
 ```
+Now you need to create a sh script that will have the name of ``startTerra.sh`` and should contain the next code:
+```bash
+#!/bin/bash
+
+cd ~/Documents/SmartTerrariumR
+exec ./SmartTerra.AppImage
+```
+Also dont forget to add execution permissions to the ``startTerra.sh`` file with the next command:
+```
+chmod +x startTerra.sh
+```
+
+After the previous step this another file should be created in order to start the ``startTerra.sh`` file and should have the name of ``startTerra.sh.desktop`` and should contain:
+```desktop
+[Desktop Entry]
+Type=Application
+Exec=/home/yourUser/Documents/SmartTerrariumR/startTerra.sh
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name[es]=Smart Terrarium
+Name=Smart Terrarium
+Comment[es]=Inits the application of the smart terrarium
+Comment=Inits the application of the smart terrarium
+```
+And the previous file exposed should be created in the next path and of not exists that folders should be created:
+```
+/home/yourUser/.config/autostart
+```
+In the previous command exposed the folders that should be created if dont exists are:
+* .config
+* autostart
 
 # This wiki is still on development and more information will be added.
