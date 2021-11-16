@@ -3,7 +3,7 @@
 
 **The project**
 * [About us](https://github.com/dmtzs/SmartTerrariumR/wiki/About-us)
-* [Documentation](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation_V1.0.0)
+* [Documentation](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation_v1.0.0)
 * [Personal notes (spanish)](https://github.com/dmtzs/SmartTerrariumR/wiki/Personal-Notes-(spanish))
 
 ****Instructives****
