@@ -1,3 +1,8 @@
+<p align="center">
+  <h1 align="center" style="margin: 0 auto 0 auto;">Instructivo</h1>
+  <h5 align="center" style="margin: 0 auto 0 auto;">Smart terrarium versión en español</h5>
+</p>
+
 # Instrucciones sobre como usar la aplicación
 La aplicación está desarrollada de tal manera que cada vez que se inicia la raspberry en la cual se corre la aplicación por lo que verás la siguiente imagen de carga en lo que se inicia de manera correcta la aplicación:
 
