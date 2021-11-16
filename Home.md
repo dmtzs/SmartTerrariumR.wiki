@@ -1,5 +1,10 @@
-Welcome to the ProyectoRaspArduino wiki!
-# Welcome to the Smart Terrarium project(Terrarium manager) wiki!
+<p align="center">
+  <img width="300" src="https://github.com/dmtzs/SmartTerrariumR/blob/master/WikiAssets/GDLogo.png" alt="GDCode-logo">
+  <h1 align="center" style="margin: 0 auto 0 auto;">Smart terrarium wiki</h1>
+  <h5 align="center" style="margin: 0 auto 0 auto;">Official smart terrarium wiki</h5>
+</p>
+
+# Welcome to the Smart terrarium wiki!
 Here are some important description, information, considerations, etc of the app in case you need to look for something.
 <br>
 Also this wiki will be used as documentation of the project.
