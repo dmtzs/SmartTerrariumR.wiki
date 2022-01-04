@@ -1,3 +1,3 @@
 <footer>
-    Smart Terrarium &copy; Diego Martinez Sanchez
+    Smart Terrarium &copy; GDCode labs & studios
 </footer>
