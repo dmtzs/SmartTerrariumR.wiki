@@ -218,3 +218,7 @@ Hay veces que pasa esto y para solucionarlo se debe crear una carpeta llamada ``
     "git.ignoreLimitWarning": true
 }
 ```
+
+## Para habilitar los shields badges para repos privados
+Se puede consultar el siguiente issue el cual responde claramente a lo que se necesita, checar si es viable implementar eso nosotros mismos.
+Podemos ir al issue dando [clic aquí](https://github.com/badges/shields/discussions/5676)
