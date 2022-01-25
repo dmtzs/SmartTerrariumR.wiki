@@ -73,3 +73,13 @@ Meanwhile below the content of the file ``appData.json``:
 * ``configuracion``:
 * ``api-credentials``:
 * ``updates``:
+
+### ``usuario`` sub fields
+
+### ``repositorio-info`` sub fields
+
+### ``configuracion`` sub fields
+
+### ``api-credentials`` sub fields
+
+### ``updates`` sub fields
