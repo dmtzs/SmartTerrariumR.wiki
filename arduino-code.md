@@ -4,7 +4,7 @@
   <h5 align="center" style="margin: 0 auto 0 auto;">Documentation Arduino</h5>
 </p>
 
-# Description
+# General description
 
 # Funciones.cpp
 
