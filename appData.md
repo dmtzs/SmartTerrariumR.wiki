@@ -61,25 +61,25 @@ Meanwhile below the content of the file ``appData.json``:
 ```
 
 ## Main fields
-* ``autor``:
-* ``nombre-app``:
-* ``version``:
-* ``descripcion-app``:
-* ``correo``:
-* ``actualizacion``:
-* ``fecha-lanzamiento``:
-* ``usuario``:
-* ``repositorio-info``:
-* ``configuracion``:
-* ``api-credentials``:
-* ``updates``:
-
-### ``usuario`` sub fields
-
-### ``repositorio-info`` sub fields
-
-### ``configuracion`` sub fields
-
-### ``api-credentials`` sub fields
-
-### ``updates`` sub fields
+* ``autor``: There is only the author of the application that is us.
+* ``nombre-app``: The name of the application.
+* ``version``: The actual version of the application.
+* ``descripcion-app``: A description about the application.
+* ``correo``: The support email to contact us.
+* ``actualizacion``: Last update in which this application was updated in production.
+* ``fecha-lanzamiento``: The date that was released this application.
+* ``usuario``: This contains fields that are going to be used for the owner of this application in produciton.
+    * ``usuario-nl``: The long name of the owner.
+    * ``usuario-nc``: The short name of the owner.
+* ``repositorio-info``: Here we are going to find the information of the repository in which this project is stored, only will appear for the ones with access.
+    * ``repositorio-host``: The platform used for store the repository of the project.
+    * ``repositorio-herramienta``: The tool used for do all the push, pull request, etc. to the repository.
+    * ``repositorio-source-https``: The URL for cloning the repository using https.
+    * ``repositorio-source-ssh``: The URL for cloning the repository using ssh.
+* ``configuracion``: the configuration used in the application for keep the actual status of the app.
+* ``api-credentials``: Credentials for the GDCode API to realize actions for updates.
+    * ``usuario``: User for the API to be used for connect us to the API.
+    * ``contrasena``: Password for being use into the API for authentication.
+* ``updates``: Here is information about some information for updates and versions of the production assets. More about this sub fields will be described after.
+    * ``assets``
+    * ``versions``
