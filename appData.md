@@ -60,7 +60,7 @@ Meanwhile below the content of the file ``appData.json``:
 }
 ```
 
-## Main fields
+## Fields
 * ``autor``: There is only the author of the application that is us.
 * ``nombre-app``: The name of the application.
 * ``version``: The actual version of the application.
