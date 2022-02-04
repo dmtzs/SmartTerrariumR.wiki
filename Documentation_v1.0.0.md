@@ -48,6 +48,10 @@ Also dont forget to add execution permissions to the ``startTerra.sh`` file with
 ```
 chmod +x startTerra.sh
 ```
+Another option for executing only with the user is:
+```
+chmod 744 startTerra.sh
+```
 
 After the previous step this another file should be created in order to start the ``startTerra.sh`` file and should have the name of ``startTerra.sh.desktop`` and should contain:
 ```desktop
