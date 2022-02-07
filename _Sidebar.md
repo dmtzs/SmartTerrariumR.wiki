@@ -2,7 +2,7 @@
 * [Home](https://github.com/dmtzs/SmartTerrariumR/wiki)
 
 **The project**
-* [Documentation](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation_v1.0.0)
+* [Documentation](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation)
     * [AppData](https://github.com/dmtzs/SmartTerrariumR/wiki/appData)
     * [Flask code](https://github.com/dmtzs/SmartTerrariumR/wiki/flask-code)
     * [Electronjs code](https://github.com/dmtzs/SmartTerrariumR/wiki/electronjs-code)
