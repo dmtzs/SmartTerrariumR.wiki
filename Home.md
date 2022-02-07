@@ -9,7 +9,7 @@ Here are some important description, information, considerations, etc of the app
 <br>
 Also this wiki will be used as documentation of the project.
 <br>
-[Click here](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation_v1.0.0) in order to go to the documentation page of the wiki.
+[Click here](https://github.com/dmtzs/SmartTerrariumR/wiki/Documentation) in order to go to the documentation page of the wiki.
 
 <br>
 
