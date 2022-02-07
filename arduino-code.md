@@ -28,9 +28,18 @@ Below we are going to start the description of the methods that appears in this 
 ## rellenarBebederoAuto
 
 # Extern.h
-
+This file is only for set an extern variable that works as a global one
 # Funciones.h
+In this file are declared the prototype functions for been used in another part of the program. Something similar like extern functions.
 
 # Global.h
+This file is for set the global variables used in the program, is only for the funciones.cpp file because its imported there but the difference between the ``extern.h`` and this file is that the extern can be used in whatever part of the program without importing it and the global should be imported.
 
 # RaspSerial.ino
+Here is the core of the program.
+This file is in charge of send the instructions and call all the functions that are in the ``funciones.cpp`` file in order to make the program work like should work.
+
+Here we have 3 main functions that will be described below:
+* ``setup``:
+* ``loop``: 
+* ``serialEvent``: 
