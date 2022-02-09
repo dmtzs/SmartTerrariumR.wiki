@@ -74,4 +74,8 @@ In the previous command exposed the folders that should be created if dont exist
 * .config
 * autostart
 
+## Release storage
+For this specific case we are using box cloud for store all this necessary releases for update the assets used in this project.
+Click [here]() to go to the part in which this is stored. Of course, you should enter your credentials before.
+
 # This wiki is still on development and more information will be added.
