@@ -76,7 +76,14 @@ Meanwhile below the content of the file ``appData.json``:
     * ``repositorio-herramienta``: The tool used for do all the push, pull request, etc. to the repository.
     * ``repositorio-source-https``: The URL for cloning the repository using https.
     * ``repositorio-source-ssh``: The URL for cloning the repository using ssh.
-* ``configuracion``: the configuration used in the application for keep the actual status of the app.
+* ``configuracion``: The configuration used in the application for keep the actual status of the app.
+    * ``modo``: The flag that will be used for switch between the automatic and manual mode:
+        * ``1``: Automatic mode
+        * ``0``: Manual mode
+    * ``dia-noche``: This flag is for know which bulb is going to be turned on:
+        * ``1``: Day
+        * ``0``: Night
+    * ``modo-dia-noche``: Still on development
 * ``api-credentials``: Credentials for the GDCode API to realize actions for updates.
     * ``usuario``: User for the API to be used for connect us to the API.
     * ``contrasena``: Password for being use into the API for authentication.
