@@ -79,6 +79,8 @@ chmod -R 755 LCD-show
 sudo ./LCD7B-show
 ```
 
+Para evitar que se apague la pantalla en raspberry pi os dar clic [aquí](https://espaciotecnologico.co/deshabilitar-apagado-automatico-pantalla-raspberry/)
+
 ## Control de versiones
 Algo común es realizar el manejo de versiones mediante 3 números: X.Y.Z y cada uno indica una cosa diferente:
 
