@@ -68,6 +68,13 @@ Para builder de electron [clic aquí](https://www.electron.build/configuration/c
 - Para checar proceso de python: ps aux | grep python3
 - Para la pantalla táctil aunque en este caso es porque es la pantalla que se compró, puede que esto cambie:
 ```
+git clone https://github.com/goodtft/LCD-show.git
+```
+```
+chmod -R 755 LCD-show
+```
+
+```
 sudo ./LCD7B-show
 ```
 
