@@ -228,3 +228,7 @@ Hay veces que pasa esto y para solucionarlo se debe crear una carpeta llamada ``
     "git.ignoreLimitWarning": true
 }
 ```
+Para configurar que se inicie desde el inicio la app en modo dev se debe crear el archivo ``displayDev.desktop`` en la ruta especificada debajo, si no se puede con el comando solo agregar sudo al inicio del mismo:
+```
+nano /etc/xdg/autostart/displayDev.desktop
+```
