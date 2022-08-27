@@ -4,7 +4,7 @@
 </p>
 
 If you already have this app installed for your terrarium and you need support (if you´re a client only):
-* Developer: GDCode labs & studios
+* Developer: Guillermo and Diego
 * Email: gd-code@outlook.com
 
 Please send an email in order to request support if needed if you are a normal user.
