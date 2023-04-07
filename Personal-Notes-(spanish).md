@@ -232,3 +232,50 @@ Para configurar que se inicie desde el inicio la app en modo dev se debe crear e
 ```
 nano /etc/xdg/autostart/displayDev.desktop
 ```
+
+## Script de bash para instalar todas las dependencias de bash que necesito en el SO de Ubuntu nada más:
+```bash
+#!/bin/bash
+
+# Install Python dependencies
+echo "Installing Python dependencies..."
+pip3 install -r requirements.txt
+if [ $? -eq 0 ]; then
+    echo "Python dependencies installed successfully."
+else
+    echo "Failed to install Python dependencies."
+fi
+
+# Install curl
+echo "Installing curl..."
+sudo apt install curl
+if [ $? -eq 0 ]; then
+    echo "curl installed successfully."
+else
+    echo "Failed to install curl."
+fi
+
+# Install Node.js
+echo "Installing Node.js..."
+curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
+cat /etc/apt/sources.list.d/nodesource.list
+sudo apt update
+sudo apt install -y nodejs
+if [ $? -eq 0 ]; then
+    echo "Node.js installed successfully."
+else
+    echo "Failed to install Node.js."
+fi
+
+# Install npm packages
+echo "Installing npm packages..."
+npm install wait-port --save-prod
+npm install electron electron-builder --save-dev
+if [ $? -eq 0 ]; then
+    echo "npm packages installed successfully."
+else
+    echo "Failed to install npm packages."
+fi
+
+echo "All commands have been executed."
+```
