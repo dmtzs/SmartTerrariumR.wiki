@@ -284,3 +284,7 @@ No hay que olvidar el comando a ejecutar para el archivo bash darle permisos de 
 ```
 chmod +x nombre_de_archivo.sh
 ```
+## Clonar repo usando https
+```
+git clone https://github.com/gd-code-md/SmartTerrariumR.git
+```
