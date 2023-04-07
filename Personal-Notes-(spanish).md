@@ -279,3 +279,8 @@ fi
 
 echo "All commands have been executed."
 ```
+
+No hay que olvidar el comando a ejecutar para el archivo bash darle permisos de ejecución que sería el siguiente comando:
+```
+chmod +x nombre_de_archivo.sh
+```
