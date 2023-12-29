@@ -1,4 +1,5 @@
 <p align="center">
+  <img width="300" src="https://github.com/dmtzs/SmartTerrariumR/blob/master/resources/Imgs/BoaEsmeraldaAppOriginal.png" alt="logo">
   <h1 align="center" style="margin: 0 auto 0 auto;">Smart terrarium wiki</h1>
   <h5 align="center" style="margin: 0 auto 0 auto;">Official smart terrarium wiki</h5>
 </p>
