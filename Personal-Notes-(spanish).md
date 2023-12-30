@@ -288,3 +288,8 @@ chmod +x nombre_de_archivo.sh
 ```
 git clone https://github.com/gd-code-md/SmartTerrariumR.git
 ```
+
+## Para compilar el programa en C `configureProject.c` se debe ejecutar el siguiente comando (La aprte final de .out tal vez no sea necesario):
+```
+gcc -o configureProject.out configureProject.c -lcurl -lminizip
+```
